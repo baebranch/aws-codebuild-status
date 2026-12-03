@@ -1,9 +1,19 @@
 # Change Log
 
-All notable changes to the "AWS Build & Compute Status" extension are documented here.
+All notable changes to the "AWS Resource Status" extension are documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [0.5.1] - 2026-12-03
+
+### Changed
+
+- Renamed the extension from "AWS Build & Compute Status" to **AWS Resource
+  Status** to reflect its broader scope. The activity bar container, command
+  palette category, and settings page are now titled "AWS Resources".
+- Updated the extension description. The extension id, command ids, and
+  `awsCodeBuild.*` settings are unchanged, so existing settings keep working.
 
 ## [0.5.0] - 2026-11-21
 

@@ -1,8 +1,8 @@
 {
   "name": "aws-codebuild-status",
-  "displayName": "AWS Build & Compute Status",
-  "description": "View AWS CodeBuild builds, EC2 instances, EBS volumes and snapshots, ECR images, and Elastic IPs in a regional tree using your local AWS CLI.",
-  "version": "0.5.0",
+  "displayName": "AWS Resource Status",
+  "description": "Browse and monitor your AWS resources in VS Code: CodeBuild builds and logs, EC2 health, EBS volumes and snapshots, ECR images, and Elastic IPs, across regions and profiles using your local AWS CLI.",
+  "version": "0.5.1",
   "publisher": "baebranch",
   "author": {
     "name": "Brian Branch"
@@ -46,7 +46,7 @@
       "activitybar": [
         {
           "id": "awsCodeBuild",
-          "title": "AWS Build & Compute",
+          "title": "AWS Resources",
           "icon": "media/codebuild.svg"
         }
       ]
@@ -64,119 +64,119 @@
       {
         "command": "awsCodeBuild.refresh",
         "title": "Refresh",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(refresh)"
       },
       {
         "command": "awsCodeBuild.refreshItem",
         "title": "Refresh",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(refresh)"
       },
       {
         "command": "awsCodeBuild.loadMore",
         "title": "Load More",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.startBuild",
         "title": "Start Build",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(play)"
       },
       {
         "command": "awsCodeBuild.openInConsole",
         "title": "Open in AWS Console",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(link-external)"
       },
       {
         "command": "awsCodeBuild.selectProfile",
         "title": "Select AWS Profile",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(account)"
       },
       {
         "command": "awsCodeBuild.openInstanceInConsole",
         "title": "Open Instance in AWS Console",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(link-external)"
       },
       {
         "command": "awsCodeBuild.copyInstanceId",
         "title": "Copy Instance ID",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(copy)"
       },
       {
         "command": "awsCodeBuild.copySnapshotId",
         "title": "Copy Snapshot ID",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(copy)"
       },
       {
         "command": "awsCodeBuild.copySnapshotVolumeId",
         "title": "Copy Source Volume ID",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.copyRepositoryUri",
         "title": "Copy Repository URI",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(copy)"
       },
       {
         "command": "awsCodeBuild.copyImageUri",
         "title": "Copy Image URI",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(copy)"
       },
       {
         "command": "awsCodeBuild.copyImageDigest",
         "title": "Copy Image Digest",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.copyPublicIp",
         "title": "Copy Public IP",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(copy)"
       },
       {
         "command": "awsCodeBuild.copyAllocationId",
         "title": "Copy Allocation ID",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.copyAddressTargetId",
         "title": "Copy Attached Instance / ENI ID",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.hideTerminated",
         "title": "Hide Terminated Instances",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.showTerminated",
         "title": "Show Terminated Instances",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.copyVolumeId",
         "title": "Copy Volume ID",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(copy)"
       },
       {
         "command": "awsCodeBuild.copyVolumeInstanceId",
         "title": "Copy Attached Instance ID",
-        "category": "AWS Build & Compute"
+        "category": "AWS Resources"
       },
       {
         "command": "awsCodeBuild.openLogs",
         "title": "View Build Logs",
-        "category": "AWS Build & Compute",
+        "category": "AWS Resources",
         "icon": "$(output)"
       }
     ],
@@ -341,7 +341,7 @@
       ]
     },
     "configuration": {
-      "title": "AWS Build & Compute Status",
+      "title": "AWS Resource Status",
       "properties": {
         "awsCodeBuild.regions": {
           "type": "array",

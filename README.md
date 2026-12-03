@@ -1,8 +1,9 @@
-# AWS Build & Compute Status
+# AWS Resource Status
 
-A VS Code extension that shows AWS CodeBuild builds, EC2 instances, EBS volumes
-and snapshots, ECR repositories and images, and Elastic IPs in a regional tree
-view. It uses your locally installed and configured AWS CLI, so there are no
+A VS Code extension for browsing and monitoring your AWS resources: CodeBuild
+builds and logs, EC2 instance health, EBS volumes and snapshots, ECR
+repositories and images, and Elastic IPs, in a regional tree view with
+per-workspace profile switching. It uses your locally installed and configured AWS CLI, so there are no
 credentials to manage inside the extension.
 
 ## Requirements
@@ -31,7 +32,7 @@ environment.
 
 ## Features
 
-- Tree view in a dedicated **AWS Build & Compute** activity bar container.
+- Tree view in a dedicated **AWS Resources** activity bar container.
 - Each region contains **CodeBuild projects**, **EC2 instances**,
   **EBS volumes**, **EBS snapshots**, **ECR repositories**, and **Elastic IPs**
   sections. Data is displayed progressively as each AWS CLI page or detail
